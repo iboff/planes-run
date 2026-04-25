@@ -1,0 +1,714 @@
+{
+    "meta": {
+        "title": "Plan 10K Rock & Roll Madrid",
+        "athlete": "Ibon",
+        "last_read": "2026-04-25 08:33:47",
+        "last_write": "2026-04-25 07:55:12"
+    },
+    "weeks": [
+        {
+            "label": "S1",
+            "dates": "2–8 mar",
+            "goal": "Activar piernas sin sobrecargar el talón",
+            "status": "done",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "2 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "10×(1' trote \/ 1' caminata)",
+                            "steps": [
+                                "Alterna 1 minuto trotando suave con 1 minuto caminando. 10 reps (~20 min).",
+                                "Ritmo muy cómodo, puedes hablar sin problema.",
+                                "Estiramientos suaves al terminar."
+                            ],
+                            "note": "Primera semana: prioridad sensaciones. Si el talón molesta, para."
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "3 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Miércoles",
+                    "date": "4 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "15×(1' trote \/ 1' caminata)",
+                            "steps": [
+                                "Igual que el martes pero 15 reps (~30 min).",
+                                "Si el talón fue bien el martes, adelante. Si no, repite las 10.",
+                                "Estiramientos al terminar."
+                            ]
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "5 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "6 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 15' correr fácil",
+                            "steps": [
+                                "Rodaje suave de activación.",
+                                "15 min muy cómodo.",
+                                "Estiramientos breves."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "7 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 20' correr fácil",
+                            "steps": [
+                                "Tirada larga: 20 minutos continuos.",
+                                "Ritmo muy suave — conversación posible.",
+                                "Vuelta calma: 5 min caminando + estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "8 mar"
+                }
+            ]
+        },
+        {
+            "label": "S2",
+            "dates": "9–15 mar",
+            "goal": "Aumentar tiempo continuo",
+            "status": "done",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "9 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 20' correr fácil",
+                            "steps": [
+                                "Calentamiento 5 min.",
+                                "20 minutos continuos a ritmo fácil.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "10 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Miércoles",
+                    "date": "11 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "8×(3' trote \/ 2' caminata)",
+                            "steps": [
+                                "3 min trotando + 2 min caminando × 8 (~40 min).",
+                                "Ritmo cómodo, no forzado.",
+                                "Estiramientos al terminar."
+                            ]
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "12 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "13 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 20' correr fácil",
+                            "steps": [
+                                "20 min suaves para consolidar la semana.",
+                                "Sin forzar.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "14 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 25' correr fácil",
+                            "steps": [
+                                "Tirada larga: 25 minutos continuos.",
+                                "Ritmo muy cómodo.",
+                                "Estiramientos post-rodaje."
+                            ]
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "15 mar"
+                }
+            ]
+        },
+        {
+            "label": "S3",
+            "dates": "16–22 mar",
+            "goal": "Consolidar 30 minutos seguidos",
+            "status": "pending",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "16 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 30' correr fácil",
+                            "steps": [
+                                "30 minutos continuos.",
+                                "Ritmo muy suave. Si notas el talón, alterna 4'\/1'.",
+                                "Estiramientos de gemelo y fascia."
+                            ],
+                            "fascitis": "Estiramiento fascia: apoya los dedos en la pared, mantén 30s × 3. Masajea la planta con pelota 2 min antes.",
+                            "note": "Primer hito. No importa el ritmo, importa llegar a los 30 min."
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "17 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Miércoles",
+                    "date": "18 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "6×(4' trote \/ 1' caminata)",
+                            "steps": [
+                                "4 min corriendo + 1 min caminando × 6 (~30 min).",
+                                "Ritmo moderado, sin forzar.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "19 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "20 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 25' correr fácil",
+                            "steps": [
+                                "25 min suaves entre el jueves y la tirada del domingo.",
+                                "Ritmo tranquilo.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "21 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 30' correr fácil",
+                            "steps": [
+                                "Tirada larga: 30 min continuos.",
+                                "Ritmo conversacional.",
+                                "Estiramientos completos."
+                            ]
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "22 mar"
+                }
+            ]
+        },
+        {
+            "label": "S4",
+            "dates": "23–29 mar",
+            "goal": "Llegar a 40 minutos continuos",
+            "status": "pending",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "23 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 35' correr fácil",
+                            "steps": [
+                                "35 minutos a ritmo fácil.",
+                                "Últimos 5 min ligeramente más vivos si te sientes bien.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "24 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Miércoles",
+                    "date": "25 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "8×(4' trote \/ 1' caminata)",
+                            "steps": [
+                                "8 series de 4 min + 1 min caminando (~40 min).",
+                                "Más activo que el martes, sin que duela.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "26 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "27 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 30' correr fácil",
+                            "steps": [
+                                "30 min a ritmo suave.",
+                                "Las piernas tienen carga — no te exijas.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "28 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 40' correr fácil",
+                            "steps": [
+                                "Primera tirada de 40 minutos.",
+                                "Ritmo muy cómodo. Si necesitas parar 1 min, no pasa nada.",
+                                "Estiramientos completos."
+                            ],
+                            "note": "Cambio de hora (dom 29 mar): a las 02:00 serán las 03:00."
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "29 mar"
+                }
+            ]
+        },
+        {
+            "label": "S5",
+            "dates": "30 mar–5 abr",
+            "goal": "Volumen serio + primer Fartlek",
+            "status": "pending",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "30 mar"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 40' correr fácil",
+                            "steps": [
+                                "40 minutos seguidos.",
+                                "Últimos 5 min más vivos si te sientes bien.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "31 mar"
+                },
+                {
+                    "sessions": [],
+                    "name": "Miércoles",
+                    "date": "1 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "fartlek",
+                            "label": "Fartlek 35' — 7×(3' vivo \/ 2' suave)",
+                            "steps": [
+                                "5 min calentamiento caminando.",
+                                "Fartlek: 3 min vivo + 2 min suave × 7 (~35 min).",
+                                "Ritmo vivo = ~75-80% esfuerzo. No es sprint.",
+                                "Vuelta calma 5 min + estiramientos."
+                            ],
+                            "fascitis": "Aceleraciones en llano, controladas. Si notas el talón, reduce a 2'\/2'."
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "2 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 30' correr fácil",
+                            "steps": [
+                                "Recuperación activa tras el Fartlek.",
+                                "30 min muy suaves.",
+                                "Estiramientos de gemelos y fascia."
+                            ]
+                        }
+                    ],
+                    "name": "Viernes",
+                    "date": "3 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Sábado",
+                    "date": "4 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "long",
+                            "label": "5' caminar + 45' correr fácil",
+                            "steps": [
+                                "Tirada más larga: 45 minutos.",
+                                "Ritmo conversacional desde el principio.",
+                                "Estiramientos completos."
+                            ]
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "5 abr"
+                }
+            ]
+        },
+        {
+            "label": "S6",
+            "dates": "6–12 abr",
+            "goal": "Acercarte al tiempo de carrera",
+            "status": "pending",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "6 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 15' correr fácil",
+                            "steps": [
+                                "15 minutos a ritmo fácil.",
+                                "Mantén ritmo constante.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "7 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 15' correr fácil",
+                            "steps": [
+                                "15 minutos a ritmo fácil.",
+                                "Mantén ritmo constante.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Miércoles",
+                    "date": "8 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Jueves",
+                    "date": "9 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "10 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "series",
+                            "label": "Series: 10×(3' vivo \/ 1' caminata)",
+                            "steps": [
+                                "Calentamiento: 5 min caminando.",
+                                "10 series: 3 min vivo + 1 min caminando (~40 min).",
+                                "Ritmo vivo = 75-80% máximo.",
+                                "Vuelta calma 5 min + estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "11 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "long",
+                            "label": "5' caminar + 50' correr fácil",
+                            "steps": [
+                                "50 minutos. Tirada más larga del plan.",
+                                "Ya cubres el tiempo de tu 10K.",
+                                "Ritmo MUY cómodo.",
+                                "Estiramientos completos."
+                            ]
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "12 abr"
+                }
+            ]
+        },
+        {
+            "label": "S7",
+            "dates": "13–19 abr",
+            "goal": "Pico de forma + 5K San Filipo",
+            "status": "pending",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "13 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Martes",
+                    "date": "14 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 30' correr fácil",
+                            "steps": [
+                                "30 min a ritmo fácil. Semana con carrera.",
+                                "Conserva energía.",
+                                "Estiramientos."
+                            ]
+                        }
+                    ],
+                    "name": "Miércoles",
+                    "date": "15 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 25' correr + 4 zancadas",
+                            "steps": [
+                                "Rodaje corto para mantener piernas activas.",
+                                "4 zancadas de 15s en llano.",
+                                "Estiramientos suaves."
+                            ]
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "16 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "17 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "20' trote muy suave",
+                            "steps": [
+                                "20 min muy suave para soltar piernas.",
+                                "No mires el ritmo.",
+                                "Estiramientos suaves."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "18 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "race",
+                            "label": "🏁 5K San Filipo — Entreno",
+                            "steps": [
+                                "Carrera 5K — como entreno, no competición.",
+                                "Empieza al 80% y mantén. No te lances.",
+                                "Objetivo: completarla bien, sin lesión."
+                            ],
+                            "note": "Este 5K te dará info valiosa: ritmo real, respuesta del talón. No importa el tiempo."
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "19 abr"
+                }
+            ]
+        },
+        {
+            "label": "S8",
+            "dates": "20–26 abr",
+            "goal": "Llegar fresco al 26 abril",
+            "status": "pending",
+            "days": [
+                {
+                    "sessions": [],
+                    "name": "Lunes",
+                    "date": "20 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 30' correr fácil",
+                            "steps": [
+                                "Rodaje regenerativo post-5K.",
+                                "Muy suave, solo soltar el cuerpo.",
+                                "Si el talón molesta, reduce a 20 min."
+                            ]
+                        }
+                    ],
+                    "name": "Martes",
+                    "date": "21 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Miércoles",
+                    "date": "22 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "5' caminar + 20' correr + 3 zancadas",
+                            "steps": [
+                                "20 min suave.",
+                                "3 zancadas de 15s al ritmo de carrera.",
+                                "Estiramientos breves."
+                            ]
+                        }
+                    ],
+                    "name": "Jueves",
+                    "date": "23 abr"
+                },
+                {
+                    "sessions": [],
+                    "name": "Viernes",
+                    "date": "24 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "run",
+                            "label": "15' trote muy suave",
+                            "steps": [
+                                "15 minutos suavísimos.",
+                                "Hidrátate bien el resto del día.",
+                                "Prepara ropa y zapatillas esta noche."
+                            ]
+                        }
+                    ],
+                    "name": "Sábado",
+                    "date": "25 abr"
+                },
+                {
+                    "sessions": [
+                        {
+                            "type": "race",
+                            "label": "🏁 10K Rock & Roll Madrid",
+                            "steps": [
+                                "Km 0-2: ritmo cómodo, hablar frases cortas. Empieza por detrás.",
+                                "Km 3-7: ritmo constante. No aceleres aunque te notes bien.",
+                                "Km 8-9: si tienes fondo, sube ligeramente.",
+                                "Último km: lo que tengas. Disfrútalo."
+                            ],
+                            "note": "Objetivo: cruzar la meta sonriendo. Terminar esta carrera con salud ES el logro."
+                        }
+                    ],
+                    "name": "Domingo",
+                    "date": "26 abr"
+                }
+            ]
+        }
+    ],
+    "progress": {
+        "w5_d1_s0": true,
+        "w0_d1_s0": true,
+        "w0_d3_s0": true,
+        "w0_d6_s0": true,
+        "w1_d1_s0": true,
+        "w1_d3_s0": true,
+        "w1_d6_s0": true,
+        "w2_d1_s0": true,
+        "w2_d3_s0": true,
+        "w2_d5_s0": true,
+        "w2_d6_s0": true,
+        "w3_d1_s0": true,
+        "w3_d5_s0": true,
+        "w3_d6_s0": true,
+        "w4_d1_s0": true,
+        "w4_d3_s0": true,
+        "w4_d4_s0": true,
+        "w5_d5_s0": true,
+        "w5_d6_s0": true,
+        "w5_d2_s0": true,
+        "w6_d2_s0": true,
+        "w6_d3_s0": true,
+        "w6_d5_s0": true,
+        "w6_d6_s0": true,
+        "w7_d1_s0": true,
+        "w7_d3_s0": true,
+        "w7_d5_s0": true
+    }
+}
